@@ -1,12 +1,16 @@
 # Coco Dental
 
-A modern responsive dental clinic landing page built with HTML, CSS, and JavaScript.
+A responsive Coco Dental website for patients in Pimple Saudagar, Pune, built with HTML, CSS, and JavaScript.
 
 ## Project structure
 
-- `index.html` — homepage structure
-- `styles.css` — design and responsive layout
-- `script.js` — mobile nav and form interaction
+- `index.html` — homepage, clinic information, treatments, FAQs, location, and appointment request form
+- `treatments/` — individual pages for teeth cleaning, whitening, clear aligners, and dental implants
+- `styles.css` — shared design and responsive layout
+- `script.js` — clinic photo carousel and WhatsApp appointment request
+- `assets/` — clinic photography and visual assets
+
+Appointment requests open WhatsApp with the details entered in the form. Patients review and send the message themselves; the site does not store appointment submissions.
 
 ## Run locally
 
